@@ -1,6 +1,6 @@
-Welcome to the onecare wiki!
 
-# Project Name - Pace University Capstone Project
+
+# OneCare - Pace University Capstone Project
 
 ***
 
