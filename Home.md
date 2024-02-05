@@ -15,9 +15,16 @@
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
  <tr>
     <td align="center" valign="center">
-      <img src="TeamPhotos/Aishwarya.png" width="250" alt="Aishwarya More">
+      <img src="TeamPhotos/Aishwarya.png" width="250">
       <br>
       Aishwarya More (<a href="mailto:student pace email id">am99715n@pace.edu</a>)
+    </td>
+  </tr>
+ <tr>
+    <td align="center" valign="center">
+      <img src="https://github.com/Lavanya-0105" width="250">
+      <br>
+      Naga Lavanya Mukku (<a href="mailto:student pace email id">nm26028n@pace.edu</a>)
     </td>
   </tr>
   <tr>
