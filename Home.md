@@ -14,8 +14,8 @@
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Aishwarya More(<a href="mailto:student pace email id">am99715n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/more-aishwarya" width="250"><br />Aishwarya More(<a href="mailto:student pace email id">am99715n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/Lavanya-0105" width="250"><br />Naga Lavanya Mukku(<a href="mailto:student pace email id">student pace email id</a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
   </tr>
   <tr>
