@@ -30,7 +30,7 @@ The "OneCare" mobile application is a comprehensive healthcare management platfo
     <td align="center" valign="center"><img src="https://github.com/more-aishwarya/OneCare/blob/main/TeamPhotos/Shiva%20Photo.jpg" width="250"><br />Shiva Krishna Maddela<br>Software Developer & Devops Engineer<br>(<a href="mailto:student pace email id">sm69485n@pace.edu</a>)</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/more-aishwarya/OneCare/blob/main/TeamPhotos/Pushpak%20photo.png" width="250"><br />Pushpak Kamisetti<br>Software Developer & Machine Learning Engineer<br>(<a href="mailto:student pace email id">pk39545n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
   </tr>
