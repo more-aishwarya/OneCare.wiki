@@ -25,9 +25,9 @@ The "OneCare" mobile application is a comprehensive healthcare management platfo
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
  <tr>
-    <td align="center" valign="center"><img src="TeamPhotos/Aishwarya.png" width="250"><br />Aishwarya More(<a href="mailto:student pace email id">am99715n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/Lavanya-0105" width="250"><br />Naga Lavanya Mukku(<a href="mailto:student pace email id">nm26028n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="TeamPhotos/Shiva Photo.jpg" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/more-aishwarya/OneCare/blob/main/TeamPhotos/Aishwarya.png" width="250"><br />Aishwarya More <br>Software Developer & Bussiness analyst<br>(<a href="mailto:student pace email id">am99715n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/more-aishwarya/OneCare/blob/main/TeamPhotos/Lavanya%20Photo.jpg" width="250"><br />Naga Lavanya Mukku<br>Front-End Developer & Manual Tester<br>(<a href="mailto:student pace email id">nm26028n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/more-aishwarya/OneCare/blob/main/TeamPhotos/Shiva%20Photo.jpg" width="250"><br />Shiva Krishna Maddela<br>Software Developer & Devops Engineer<br>(<a href="mailto:student pace email id">sm69485n@pace.edu</a>)</td>
   </tr>
   <tr>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
