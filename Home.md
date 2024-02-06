@@ -87,8 +87,8 @@ For icons please refer - https://devicon.dev
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1]()
+[Persona 1- Aisha](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/ProductPersonas/Aisha(Software_Developer).png)
 <br/>
-[Persona 2]()
+[Persona 2-Sarah](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/ProductPersonas/Sarah%20(Senior%20Citizen).png)
 <br/>
-[Persona 3]()
+[Persona 3- James](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/ProductPersonas/James(Sales_Executive).png)
