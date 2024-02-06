@@ -5,8 +5,9 @@
 ***
 
 ## Project Description
+[View Project Description as PDF](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/Project%20Description%20-%20OneCare.pdf) |
+[Download Project Description as Word Document](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/ProjectDescription)
 
-[View Project Description as PDF]() | [Download Project Description as Word Document]()
 
 ***
 
@@ -76,7 +77,8 @@ For icons please refer - https://devicon.dev
 
 ### Team Working Agreement
 
-[Team Working Agreement as PDF]() | <a id="raw-url" href="">Download Team Working Agreement as Word Document</a>
+[Team Working Agreement as PDF](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/Team%20Working%20Agreement%20.pdf) | 
+[Download Team Working Agreement as Word Document](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/Team%20Working%20Agreement.docx)
 
 
 ***
