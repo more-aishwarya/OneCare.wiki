@@ -26,13 +26,13 @@ The "OneCare" mobile application is a comprehensive healthcare management platfo
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
  <tr>
     <td align="center" valign="center"><img src="https://github.com/more-aishwarya/OneCare/blob/main/TeamPhotos/Aishwarya.png" width="250"><br />Aishwarya More <br>Software Developer & Bussiness analyst<br>(<a href="mailto:student pace email id">am99715n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/more-aishwarya/OneCare/blob/main/TeamPhotos/Lavanya%20Photo.jpg" width="250"><br />Naga Lavanya Mukku<br>Front-End Developer & Software test Engineer<br>(<a href="mailto:student pace email id">nm26028n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/more-aishwarya/OneCare/blob/main/TeamPhotos/Lavanya%20Photo.jpg" width="250"><br />Naga Lavanya Mukku<br>Back-End Developer & Software test Engineer<br>(<a href="mailto:student pace email id">nm26028n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/more-aishwarya/OneCare/blob/main/TeamPhotos/Shiva%20Photo.jpg" width="250"><br />Shiva Krishna Maddela<br>Software Developer & Devops Engineer<br>(<a href="mailto:student pace email id">sm69485n@pace.edu</a>)</td>
   </tr>
   <tr>
     <td align="center" valign="center"><img src="https://github.com/more-aishwarya/OneCare/blob/main/TeamPhotos/Pushpak%20photo.png" width="250"><br />Pushpak Kamisetti<br>Software Developer & Machine Learning Engineer<br>(<a href="mailto:student pace email id">pk39545n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Afroze Fatima (<a href="mailto:student pace email id">student pace email id</a>)</td>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Student name(<a href="mailto:student pace email id">student pace email id</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/more-aishwarya/OneCare/blob/main/TeamPhotos/Afroze.jpg" width="250"><br />Afroze Fatima<br> Software Developer(<a href="mailto:student pace email id">an75415n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/more-aishwarya/OneCare/blob/main/TeamPhotos/Shashidhar.jpeg" width="250"><br />shashidhar pinumalla <br>Front-End Developer<br>​(<a href="mailto:student pace email id">sp16592n@pace.edu</a>)</td>
   </tr>
 </table>
 
