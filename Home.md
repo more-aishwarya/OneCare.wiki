@@ -8,7 +8,7 @@
 
 ## Project Description
 [View Project Description as PDF](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/Project%20Description%20-%20OneCare.pdf) |
-[Download Project Description as Word Document](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/ProjectDescription)
+[View Project Description as Word Document](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/ProjectDescription)
 
 
 ***
