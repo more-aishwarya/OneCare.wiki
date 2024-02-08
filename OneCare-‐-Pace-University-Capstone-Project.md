@@ -1,16 +1,12 @@
 
-
 ![MasterHead](https://github.com/more-aishwarya/OneCare/blob/main/assets/ProjectBanner.png)
 
 ***
-
 ## Project Description
 [View Project Description as PDF](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/Project%20Description%20-%20OneCare.pdf) |
 [View Project Description as Word Document](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/ProjectDescription)
 
-
 ***
-
 ##  Project Overview:
 The "OneCare" mobile application is a comprehensive healthcare management platform designed to streamline various healthcare services, including appointment scheduling, medication management, health tracking, stress management tools, and predictive medicine capabilities. The primary objective of the application is to empower users to take control of their health and well-being, offering a convenient and personalized experience.
 
@@ -23,7 +19,6 @@ The "OneCare" mobile application is a comprehensive healthcare management platfo
 * One-Stop-Shop: OneCare serves as a one-stop-shop for all healthcare needs, offering a comprehensive suite of services to support users' health and wellness journey
 
 ## Team Members
-
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
  <tr>
     <td align="center" valign="center"><img src="https://github.com/more-aishwarya/OneCare/blob/main/TeamPhotos/Aishwarya.png" width="250"><br />Aishwarya More <br>Software Developer & Bussiness analyst<br>(<a href="mailto:student pace email id">am99715n@pace.edu</a>)</td>
@@ -82,7 +77,6 @@ The project will be executed in multiple sprints, with each sprint focusing on s
 
             
           
-
 For icons please refer - https://devicon.dev
 
 ***
@@ -94,8 +88,8 @@ For icons please refer - https://devicon.dev
 ### Presentations (Sprint Reviews)
 Sprint 0 :-
 1. [Watch Deliverable 1 Presentation Video]()
-<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/more-aishwarya/OneCare/blob/main/PowerPointPresentation/OneCare.pdf)
-<br />1b. [Download Deliverable sprint 0 Presentation Slides as PowerPoint](https://github.com/more-aishwarya/OneCare/blob/main/PowerPointPresentation/OneCare_Sprint0.pptx)
+<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/more-aishwarya/OneCare/blob/main/PowerPointPresentation/Sprint0/OneCare.pdf
+<br />1b. [Download Deliverable sprint 0 Presentation Slides as PowerPoint](https://github.com/more-aishwarya/OneCare/blob/main/PowerPointPresentation/Sprint0/OneCare_Sprint0.pptx)
 
 ### Sprint Burndown Charts and Completed Tasks
 
