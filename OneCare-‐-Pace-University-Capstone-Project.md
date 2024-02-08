@@ -1,7 +1,5 @@
 
 
-# OneCare - Pace University Capstone Project
-
 ![MasterHead](https://github.com/more-aishwarya/OneCare/blob/main/assets/ProjectBanner.png)
 
 ***
