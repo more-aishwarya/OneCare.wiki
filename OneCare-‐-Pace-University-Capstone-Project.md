@@ -93,7 +93,7 @@ Sprint 0 :-
 
 ### Sprint Burndown Charts and Completed Tasks
 
-1. [Deliverable 1 Completed Tasks]()
+1. [Deliverable 1 Completed Tasks](https://github.com/more-aishwarya/OneCare/blob/main/PowerPointPresentation/Sprint0/Sprint0_DeliverableCompleted.png)
 
 ### Team Working Agreement
 
