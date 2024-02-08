@@ -83,7 +83,7 @@ For icons please refer - https://devicon.dev
 
 ### Presentations (Sprint Reviews)
 Sprint 0 :-
-1. [Watch Deliverable 1 Presentation Video]()
+1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=lmbX8sqvsSM)
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/more-aishwarya/OneCare/blob/main/PowerPointPresentation/Sprint0/OneCare.pdf)
 <br />1b. [Download Deliverable sprint 0 Presentation Slides as PowerPoint](https://github.com/more-aishwarya/OneCare/blob/main/PowerPointPresentation/Sprint0/OneCare_Sprint0.pptx)
 
