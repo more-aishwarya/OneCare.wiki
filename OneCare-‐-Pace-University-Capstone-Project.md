@@ -35,11 +35,7 @@ The "OneCare" mobile application is a comprehensive healthcare management platfo
 ***
 
 ## Project Design
-##  Problem Statement:
-For Patients and Doctors:
-In the current healthcare landscape, individuals often struggle to efficiently manage their health. Patients find it challenging to coordinate communication, schedule appointments, organize medical records, and adhere to treatment plans. Doctors face difficulties in streamlining their interactions with patients and providing holistic care.
 
-## Solution:
 OneCare addresses these challenges by offering a unified healthcare platform that encompasses the following key features:
 * Communication: Facilitates seamless communication between patients and doctors, ensuring efficient exchange of information and queries.
 * Appointment Scheduling: Allows users to schedule and manage appointments conveniently, reducing wait times and enhancing accessibility to healthcare services.
