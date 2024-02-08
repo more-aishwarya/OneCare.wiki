@@ -40,9 +40,30 @@ The "OneCare" mobile application is a comprehensive healthcare management platfo
 ***
 
 ## Project Design
+##  Problem Statement:
+For Patients and Doctors:
+In the current healthcare landscape, individuals often struggle to efficiently manage their health. Patients find it challenging to coordinate communication, schedule appointments, organize medical records, and adhere to treatment plans. Doctors face difficulties in streamlining their interactions with patients and providing holistic care.
+
+## Solution:
+OneCare addresses these challenges by offering a unified healthcare platform that encompasses the following key features:
+* Communication: Facilitates seamless communication between patients and doctors, ensuring efficient exchange of information and queries.
+* Appointment Scheduling: Allows users to schedule and manage appointments conveniently, reducing wait times and enhancing accessibility to healthcare services.
+* Medical Record Organization: Provides a centralized system for organizing and managing medical records, ensuring easy access and retrieval of essential health information.
+* Predictive Medicine: Utilizes Deep Learning Neural Network (LSTM) technology to predict suitable medications based on reported symptoms, offering personalized and timely healthcare recommendations.
+* Medication Reminders: Implements a system for medication reminders, helping users stay on track with their treatment plans and enhancing medication adherence.
+* Stress Management: Incorporates stress management tools, including recorded meditation sessions, to promote mental well-being and holistic health.
+
+The project will be executed in multiple sprints, with each sprint focusing on specific features and functionalities. The estimated timeline for the initial release is as follows:
+* Sprint 0 (Setup and Planning): 
+  Setup project repository, documents, and initial planning.
+* Sprint 1 (Core Features): 
+  Implement communication, appointment scheduling, and medical record organization.
+* Sprint 2 (Predictive Medicine): 
+  Integrate Deep Learning Neural Network for predictive medicine.
+* Sprint 3 (Additional Functionalities):
+  Implement medication reminders and stress management tools.Conduct comprehensive testing, gather feedback, and make refinements.
 
 
-An overview of how you are going to implement this project goes here
 
 ***
 
@@ -71,10 +92,10 @@ For icons please refer - https://devicon.dev
 
 
 ### Presentations (Sprint Reviews)
+Sprint 0 :-
 1. [Watch Deliverable 1 Presentation Video]()
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/more-aishwarya/OneCare/blob/main/PowerPointPresentation/OneCare.pdf)
-<br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
-
+<br />1b. [Download Deliverable sprint 0 Presentation Slides as PowerPoint](https://github.com/more-aishwarya/OneCare/blob/main/PowerPointPresentation/OneCare_Sprint0.pptx)
 
 ### Sprint Burndown Charts and Completed Tasks
 
@@ -82,7 +103,7 @@ For icons please refer - https://devicon.dev
 
 ### Team Working Agreement
 
-[Team Working Agreement as PDF](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/Team%20Working%20Agreement%20.pdf) | 
+[Team Working Agreement as PDF](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/Team%20Working%20Agreement.pdf) | 
 [Download Team Working Agreement as Word Document](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/Team%20Working%20Agreement.docx)
 
 
