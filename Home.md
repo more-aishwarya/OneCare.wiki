@@ -34,7 +34,7 @@ The "OneCare" mobile application is a comprehensive healthcare management platfo
   </tr>
   <tr>
     <td align="center" valign="center"><img src="https://github.com/more-aishwarya/OneCare/blob/main/TeamPhotos/Pushpak%20photo.png" width="250"><br />Pushpak Kamisetti<br>Software Developer & Machine Learning Engineer<br>(<a href="mailto:student pace email id">pk39545n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/more-aishwarya/OneCare/blob/main/TeamPhotos/Afroze.jpg" width="250"><br />Afroze Fatima<br> Software Developer(<a href="mailto:student pace email id">an75415n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/more-aishwarya/OneCare/blob/main/TeamPhotos/Afroze.jpg" width="250"><br />Afroze Fatima<br> Software Developer<br>(<a href="mailto:student pace email id">an75415n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/more-aishwarya/OneCare/blob/main/TeamPhotos/Shashidhar.jpeg" width="250"><br />shashidhar pinumalla <br>Front-End Developer<br>​(<a href="mailto:student pace email id">sp16592n@pace.edu</a>)</td>
   </tr>
 </table>
