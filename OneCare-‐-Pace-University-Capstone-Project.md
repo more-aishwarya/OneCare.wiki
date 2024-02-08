@@ -72,8 +72,8 @@ For icons please refer - https://devicon.dev
 
 ### Presentations (Sprint Reviews)
 1. [Watch Deliverable 1 Presentation Video]()
-<br />1a. [View Deliverable 1 Presentation Slides as PDF]()
-<br />1b. <a id="raw-url" href="https://github.com/more-aishwarya/OneCare/blob/main/PowerPointPresentation/OneCare.pdf">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/more-aishwarya/OneCare/blob/main/PowerPointPresentation/OneCare.pdf)
+<br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
 
 ### Sprint Burndown Charts and Completed Tasks
