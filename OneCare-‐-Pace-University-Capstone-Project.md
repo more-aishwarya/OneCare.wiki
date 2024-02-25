@@ -70,6 +70,7 @@ The project will be executed in multiple sprints, with each sprint focusing on s
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original-wordmark.svg" title="Github" alt="Github" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original-wordmark.svg" title="Github" alt="Github" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original-wordmark.svg" title="vscode" alt="vscode" width="120" height="120"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" title="vscode" alt="vscode" width="120" height="120"/>&nbsp;
 
             
           
@@ -83,13 +84,22 @@ For icons please refer - https://devicon.dev
 
 ### Presentations (Sprint Reviews)
 Sprint 0 :-
-1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=lmbX8sqvsSM)
-<br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/more-aishwarya/OneCare/blob/main/PowerPointPresentation/Sprint0/OneCare.pdf)
+1. [Watch Deliverable Sprint 0 Presentation Video](https://www.youtube.com/watch?v=lmbX8sqvsSM)
+<br />1a. [View Deliverable Sprint 0 Slides as PDF](https://github.com/more-aishwarya/OneCare/blob/main/PowerPointPresentation/Sprint0/OneCare.pdf)
 <br />1b. [Download Deliverable sprint 0 Presentation Slides as PowerPoint](https://github.com/more-aishwarya/OneCare/blob/main/PowerPointPresentation/Sprint0/OneCare_Sprint0.pptx)
 
 ### Sprint Burndown Charts and Completed Tasks
 
-1. [Deliverable 1 Completed Tasks](https://github.com/more-aishwarya/OneCare/blob/main/PowerPointPresentation/Sprint0/Sprint0_DeliverableCompleted.png)
+1. [Deliverable Sprint 0 Completed Tasks](https://github.com/more-aishwarya/OneCare/blob/main/PowerPointPresentation/Sprint0/Sprint0_DeliverableCompleted.png)
+
+Sprint 1 :-
+1. [Watch Deliverable Sprint 1 Presentation Video](https://www.youtube.com/watch?v=lmbX8sqvsSM)
+<br />1a. [View Deliverable Sprint 1 Presentation Slides as PDF](https://github.com/more-aishwarya/OneCare/blob/main/PowerPointPresentation/Sprint0/OneCare.pdf)
+<br />1b. [Download Deliverable Sprint 1 Presentation Slides as PowerPoint](https://github.com/more-aishwarya/OneCare/blob/main/PowerPointPresentation/Sprint0/OneCare_Sprint0.pptx)
+
+### Sprint Burndown Charts and Completed Tasks
+
+1. [Deliverable Sprint 1 Completed Tasks](https://github.com/more-aishwarya/OneCare/blob/main/PowerPointPresentation/Sprint0/Sprint0_DeliverableCompleted.png)
 
 ### Team Working Agreement
 
@@ -103,6 +113,8 @@ Sprint 0 :-
 ## Additional Project Artifacts
 
 ### Product Personas
+Sprint 0 :-
+
 [Persona 1- Aisha](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/ProductPersonas/Aisha(Software_Developer).png)
 <br/>
 [Persona 2-Sarah](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/ProductPersonas/Sarah%20(Senior%20Citizen).png)
