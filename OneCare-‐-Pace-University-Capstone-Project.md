@@ -63,7 +63,6 @@ The project will be executed in multiple sprints, with each sprint focusing on s
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" title="React" alt="React" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" title="Python" alt="Python" width="120" height="120"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" title="My-Sql" alt="My-Sql" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original-wordmark.svg" title="Jupyter" alt="Jupyter" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/atom/atom-original.svg" title="Atom" alt="Atom" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original-wordmark.svg" title="TensorFlow" alt="TensorFlow" width="120" height="120"/>&nbsp;
@@ -101,6 +100,7 @@ Sprint 1 :-
 
 1. [Deliverable Sprint 1 Completed Tasks](https://github.com/more-aishwarya/OneCare/blob/main/PowerPointPresentation/Sprint0/Sprint0_DeliverableCompleted.png)
 
+
 ### Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/Team%20Working%20Agreement.pdf) | 
@@ -111,6 +111,7 @@ Sprint 1 :-
 
 
 ## Additional Project Artifacts
+### Figma design
 
 ### Product Personas
 Sprint 0 :-
@@ -120,3 +121,6 @@ Sprint 0 :-
 [Persona 2-Sarah](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/ProductPersonas/Sarah%20(Senior%20Citizen).png)
 <br/>
 [Persona 3- James](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/ProductPersonas/James(Sales_Executive).png)
+
+Sprint 1 :-
+
