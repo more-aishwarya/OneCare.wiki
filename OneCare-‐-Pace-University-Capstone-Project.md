@@ -48,11 +48,11 @@ The project will be executed in multiple sprints, with each sprint focusing on s
 * Sprint 0 (Setup and Planning): 
   Setup project repository, documents, and initial planning.
 * Sprint 1 (Core Features): 
-  Implement communication, appointment scheduling, and medical record organization.
-* Sprint 2 (Predictive Medicine): 
-  Integrate Deep Learning Neural Network for predictive medicine.
+  Implement Login Authentication,Password Reset ,Appointment scheduling,View appointments as doctor.
+* Sprint 2 (Predictive Medicine learning and other features): 
+  Integrate Deep Learning Neural Network for predictive medicine,Search doctor, medication reminder.
 * Sprint 3 (Additional Functionalities):
-  Implement medication reminders and stress management tools.Conduct comprehensive testing, gather feedback, and make refinements.
+  Conduct comprehensive testing, gather feedback, and make refinements.
 
 
 
