@@ -111,7 +111,10 @@ Sprint 1 :-
 
 
 ## Additional Project Artifacts
-### Figma design (https://www.figma.com/file/PztAFgLOWfy34bfe6XDJLf/OneCare-FIgma?type=design&node-id=0%3A1&mode=design&t=b2Sqk6VnvQxhH2PW-1)
+
+### Figma Design
+
+ [Figma design](https://www.figma.com/file/PztAFgLOWfy34bfe6XDJLf/OneCare-FIgma?type=design&node-id=0%3A1&mode=design&t=b2Sqk6VnvQxhH2PW-1)
 
 ### Product Personas
 Sprint 0 :-
