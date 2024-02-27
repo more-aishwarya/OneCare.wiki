@@ -55,8 +55,6 @@ The project will be executed in multiple sprints, with each sprint focusing on s
   Conduct comprehensive testing, gather feedback, and make refinements.
 
 
-
-
 ***
 
 ### Languages and Tools
@@ -99,7 +97,7 @@ Sprint 1 :-
 
 ### Sprint Burndown Charts and Completed Tasks
 
-1. [Deliverable Sprint 1 Completed Tasks](https://github.com/more-aishwarya/OneCare/blob/main/PowerPointPresentation/Sprint0/Sprint0_DeliverableCompleted.png)
+1. [Deliverable Sprint 1 Completed Tasks](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Sprint1_DeliverableCompleted.png)
 
 
 ### Team Working Agreement
