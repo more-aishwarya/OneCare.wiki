@@ -56,6 +56,7 @@ The project will be executed in multiple sprints, with each sprint focusing on s
 
 
 
+
 ***
 
 ### Languages and Tools
@@ -127,3 +128,8 @@ Sprint 0 :-
 
 Sprint 1 :-
 
+[Persona 1- Maria](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Personas/Maria.pdf)
+<br/>
+[Persona 2-Michael](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Personas/Michael.pdf)
+<br/>
+[Persona 3- Sarah](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Personas/Sarah.pdf)
