@@ -115,6 +115,14 @@ Sprint 1 :-
 
  [Figma design](https://www.figma.com/file/PztAFgLOWfy34bfe6XDJLf/OneCare-FIgma?type=design&node-id=0%3A1&mode=design&t=b2Sqk6VnvQxhH2PW-1)
 
+
+### Acceptance Criteria 
+[View Acceptance Criteria  as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Acceptance%20criteria.pdf) | [Download Acceptance Criteria  as Excel Workbook](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Acceptance_crieria.xlsx)
+
+
+### Application Test Cases
+[View Test Cases as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Test%20Cases.pdf) | [Download Test Cases as Excel Workbook](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Test%20Cases%20.xlsx)
+
 ### Product Personas
 Sprint 0 :-
 
