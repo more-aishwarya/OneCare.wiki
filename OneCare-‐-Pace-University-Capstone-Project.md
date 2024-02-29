@@ -91,7 +91,7 @@ Sprint 0 :-
 1. [Deliverable Sprint 0 Completed Tasks](https://github.com/more-aishwarya/OneCare/blob/main/PowerPointPresentation/Sprint0/Sprint0_DeliverableCompleted.png)
 
 Sprint 1 :-
-1. [Watch Deliverable Sprint 1 Presentation Video](https://www.youtube.com/watch?v=lmbX8sqvsSM)
+1. [Watch Deliverable Sprint 1 Presentation Video](https://youtu.be/9cJP6lDa7PQ)
 <br />1a. [View Deliverable Sprint 1 Presentation Slides as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/OneCareSprint1.pdf)
 <br />1b. [Download Deliverable Sprint 1 Presentation Slides as PowerPoint](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/OneCareSprint1.pptx)
 
