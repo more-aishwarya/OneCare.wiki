@@ -92,8 +92,8 @@ Sprint 0 :-
 
 Sprint 1 :-
 1. [Watch Deliverable Sprint 1 Presentation Video](https://www.youtube.com/watch?v=lmbX8sqvsSM)
-<br />1a. [View Deliverable Sprint 1 Presentation Slides as PDF](https://github.com/more-aishwarya/OneCare/blob/main/PowerPointPresentation/Sprint0/OneCare.pdf)
-<br />1b. [Download Deliverable Sprint 1 Presentation Slides as PowerPoint](https://github.com/more-aishwarya/OneCare/blob/main/PowerPointPresentation/Sprint0/OneCare_Sprint0.pptx)
+<br />1a. [View Deliverable Sprint 1 Presentation Slides as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/OneCareSprint1.pdf)
+<br />1b. [Download Deliverable Sprint 1 Presentation Slides as PowerPoint](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/OneCareSprint1.pptx)
 
 ### Sprint Burndown Charts and Completed Tasks
 
