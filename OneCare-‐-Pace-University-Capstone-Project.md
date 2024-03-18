@@ -128,13 +128,13 @@ Sprint Burndown Charts and Completed Tasks:-
 _Sprint 1_
 [View Acceptance Criteria  as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Acceptance%20criteria.pdf) | [Download Acceptance Criteria  as Excel Workbook](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Acceptance_crieria.xlsx)<br>
  _Sprint 2_
-[View Acceptance Criteria  as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Acceptance%20criteria.pdf) | [Download Acceptance Criteria  as Excel Workbook](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Acceptance_crieria.xlsx)
+[View Acceptance Criteria  as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/Acceptance%20criteria.pdf) | [Download Acceptance Criteria  as Excel Workbook](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/AcceptanceCriteria.xlsx)
 
 ### Application Test Cases
 _Sprint 1_
 [View Test Cases as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Test%20Cases.pdf) | [Download Test Cases as Excel Workbook](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Test%20Cases%20.xlsx)<br>
  _Sprint 2_
-[View Test Cases as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Test%20Cases.pdf) | [Download Test Cases as Excel Workbook](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Test%20Cases%20.xlsx)
+[View Test Cases as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/Testcases.pdf) | [Download Test Cases as Excel Workbook](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/Testcases.xlsx)
 
 ### Product Personas
  _Sprint 0 :-_<br>
