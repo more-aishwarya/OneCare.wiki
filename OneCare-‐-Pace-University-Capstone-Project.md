@@ -122,7 +122,7 @@ Sprint Burndown Charts and Completed Tasks:-
 
 ### Figma Design
  _Sprint 1_ :- [Figma design](https://www.figma.com/file/PztAFgLOWfy34bfe6XDJLf/OneCare-FIgma?type=design&node-id=0%3A1&mode=design&t=b2Sqk6VnvQxhH2PW-1)<br>
- _Sprint 2_ :- [Figma design](https://www.figma.com/file/PztAFgLOWfy34bfe6XDJLf/OneCare-FIgma?type=design&node-id=0%3A1&mode=design&t=b2Sqk6VnvQxhH2PW-1)
+ _Sprint 2_ :- [Figma design](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/figma_sprint2.pdf)
 
 ### Acceptance Criteria 
 _Sprint 1_
