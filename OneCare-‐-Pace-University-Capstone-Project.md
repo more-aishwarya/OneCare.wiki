@@ -153,8 +153,8 @@ _Sprint 1 :-_ <br>
 
 
  _Sprint 2 :-_ <br>
-[Persona 1- Maria](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Personas/Maria.pdf)
+[Persona 1- Maria](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/Personas/Maria.pdf)
 <br/>
-[Persona 2-Michael](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Personas/Michael.pdf)
+[Persona 2-Michael](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/Personas/Parthna%20De.pdf)
 <br/>
-[Persona 3- Sarah](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Personas/Sarah.pdf)
+[Persona 3- Sarah](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/Personas/Sarah.pdf)
