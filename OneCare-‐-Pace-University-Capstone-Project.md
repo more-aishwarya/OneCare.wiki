@@ -79,61 +79,82 @@ For icons please refer - https://devicon.dev
 
 ## CS691 - Spring 2024 Deliverables
 
-
 ### Presentations (Sprint Reviews)
-Sprint 0 :-
+### _Sprint 0 :-_
 1. [Watch Deliverable Sprint 0 Presentation Video](https://www.youtube.com/watch?v=lmbX8sqvsSM)
 <br />1a. [View Deliverable Sprint 0 Slides as PDF](https://github.com/more-aishwarya/OneCare/blob/main/PowerPointPresentation/Sprint0/OneCare.pdf)
 <br />1b. [Download Deliverable sprint 0 Presentation Slides as PowerPoint](https://github.com/more-aishwarya/OneCare/blob/main/PowerPointPresentation/Sprint0/OneCare_Sprint0.pptx)
 
-### Sprint Burndown Charts and Completed Tasks
+ Sprint Burndown Charts and Completed Tasks:-
+[Deliverable Sprint 0 Completed Tasks](https://github.com/more-aishwarya/OneCare/blob/main/PowerPointPresentation/Sprint0/Sprint0_DeliverableCompleted.png)
 
-1. [Deliverable Sprint 0 Completed Tasks](https://github.com/more-aishwarya/OneCare/blob/main/PowerPointPresentation/Sprint0/Sprint0_DeliverableCompleted.png)
-
-Sprint 1 :-
+### _Sprint 1 :-_
 1. [Watch Deliverable Sprint 1 Presentation Video](https://youtu.be/9cJP6lDa7PQ)
 <br />1a. [View Deliverable Sprint 1 Presentation Slides as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/OneCareSprint1.pdf)
 <br />1b. [Download Deliverable Sprint 1 Presentation Slides as PowerPoint](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/OneCareSprint1.pptx)
 
-### Sprint Burndown Charts and Completed Tasks
+ Sprint Burndown Charts and Completed Tasks:- 
+[Deliverable Sprint 1 Completed Tasks](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Sprint1_DeliverableCompleted.png)
 
-1. [Deliverable Sprint 1 Completed Tasks](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Sprint1_DeliverableCompleted.png)
+
+### _Sprint 2 :-_
+1. [Watch Deliverable Sprint 2 Presentation Video](https://youtu.be/9cJP6lDa7PQ)
+<br />1a. [View Deliverable Sprint 2 Presentation Slides as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/OneCareSprint1.pdf)
+<br />1b. [Download Deliverable Sprint 2 Presentation Slides as PowerPoint](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/OneCareSprint1.pptx)
+
+Sprint Burndown Charts and Completed Tasks:-
+[Deliverable Sprint 2  Completed Tasks](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Sprint1_DeliverableCompleted.png)
 
 
-### Team Working Agreement
-
-[Team Working Agreement as PDF](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/Team%20Working%20Agreement.pdf) | 
-[Download Team Working Agreement as Word Document](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/Team%20Working%20Agreement.docx)
 
 
 ***
 
-
 ## Additional Project Artifacts
+### Technical Paper
+[Technical Paper as PDF](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/Team%20Working%20Agreement.pdf) | 
+[Download Technical Paper as Word Document](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/Team%20Working%20Agreement.docx)
+
+
+### Team Working Agreement
+[Team Working Agreement as PDF](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/Team%20Working%20Agreement.pdf) | 
+[Download Team Working Agreement as Word Document](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/Team%20Working%20Agreement.docx)
 
 ### Figma Design
-
+  ### _Sprint 1_
+ [Figma design](https://www.figma.com/file/PztAFgLOWfy34bfe6XDJLf/OneCare-FIgma?type=design&node-id=0%3A1&mode=design&t=b2Sqk6VnvQxhH2PW-1)
+ ### _Sprint 2_
  [Figma design](https://www.figma.com/file/PztAFgLOWfy34bfe6XDJLf/OneCare-FIgma?type=design&node-id=0%3A1&mode=design&t=b2Sqk6VnvQxhH2PW-1)
 
-
 ### Acceptance Criteria 
+ ### _Sprint 1_
+[View Acceptance Criteria  as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Acceptance%20criteria.pdf) | [Download Acceptance Criteria  as Excel Workbook](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Acceptance_crieria.xlsx)
+ ### _Sprint 2_
 [View Acceptance Criteria  as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Acceptance%20criteria.pdf) | [Download Acceptance Criteria  as Excel Workbook](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Acceptance_crieria.xlsx)
 
-
 ### Application Test Cases
+ ### _Sprint 1_
+[View Test Cases as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Test%20Cases.pdf) | [Download Test Cases as Excel Workbook](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Test%20Cases%20.xlsx)
+ ### _Sprint 2_
 [View Test Cases as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Test%20Cases.pdf) | [Download Test Cases as Excel Workbook](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Test%20Cases%20.xlsx)
 
 ### Product Personas
-Sprint 0 :-
-
+### _Sprint 0 :-_
 [Persona 1- Aisha](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/ProductPersonas/Aisha(Software_Developer).png)
 <br/>
 [Persona 2-Sarah](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/ProductPersonas/Sarah%20(Senior%20Citizen).png)
 <br/>
 [Persona 3- James](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/ProductPersonas/James(Sales_Executive).png)
 
-Sprint 1 :-
+### _Sprint 1 :-_
+[Persona 1- Maria](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Personas/Maria.pdf)
+<br/>
+[Persona 2-Michael](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Personas/Michael.pdf)
+<br/>
+[Persona 3- Sarah](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Personas/Sarah.pdf)
 
+
+### _Sprint 2 :-_
 [Persona 1- Maria](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Personas/Maria.pdf)
 <br/>
 [Persona 2-Michael](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Personas/Michael.pdf)
