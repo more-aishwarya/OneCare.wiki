@@ -121,32 +121,30 @@ Sprint Burndown Charts and Completed Tasks:-
 [Download Team Working Agreement as Word Document](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/Team%20Working%20Agreement.docx)
 
 ### Figma Design
-  ### _Sprint 1_
- [Figma design](https://www.figma.com/file/PztAFgLOWfy34bfe6XDJLf/OneCare-FIgma?type=design&node-id=0%3A1&mode=design&t=b2Sqk6VnvQxhH2PW-1)
- ### _Sprint 2_
- [Figma design](https://www.figma.com/file/PztAFgLOWfy34bfe6XDJLf/OneCare-FIgma?type=design&node-id=0%3A1&mode=design&t=b2Sqk6VnvQxhH2PW-1)
+ _Sprint 1_ :- [Figma design](https://www.figma.com/file/PztAFgLOWfy34bfe6XDJLf/OneCare-FIgma?type=design&node-id=0%3A1&mode=design&t=b2Sqk6VnvQxhH2PW-1)<br>
+ _Sprint 2_ :- [Figma design](https://www.figma.com/file/PztAFgLOWfy34bfe6XDJLf/OneCare-FIgma?type=design&node-id=0%3A1&mode=design&t=b2Sqk6VnvQxhH2PW-1)
 
 ### Acceptance Criteria 
- ### _Sprint 1_
-[View Acceptance Criteria  as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Acceptance%20criteria.pdf) | [Download Acceptance Criteria  as Excel Workbook](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Acceptance_crieria.xlsx)
- ### _Sprint 2_
+_Sprint 1_
+[View Acceptance Criteria  as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Acceptance%20criteria.pdf) | [Download Acceptance Criteria  as Excel Workbook](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Acceptance_crieria.xlsx)<br>
+ _Sprint 2_
 [View Acceptance Criteria  as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Acceptance%20criteria.pdf) | [Download Acceptance Criteria  as Excel Workbook](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Acceptance_crieria.xlsx)
 
 ### Application Test Cases
- ### _Sprint 1_
-[View Test Cases as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Test%20Cases.pdf) | [Download Test Cases as Excel Workbook](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Test%20Cases%20.xlsx)
- ### _Sprint 2_
+_Sprint 1_
+[View Test Cases as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Test%20Cases.pdf) | [Download Test Cases as Excel Workbook](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Test%20Cases%20.xlsx)<br>
+ _Sprint 2_
 [View Test Cases as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Test%20Cases.pdf) | [Download Test Cases as Excel Workbook](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Test%20Cases%20.xlsx)
 
 ### Product Personas
-### _Sprint 0 :-_
+ _Sprint 0 :-_<br>
 [Persona 1- Aisha](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/ProductPersonas/Aisha(Software_Developer).png)
 <br/>
 [Persona 2-Sarah](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/ProductPersonas/Sarah%20(Senior%20Citizen).png)
 <br/>
 [Persona 3- James](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/ProductPersonas/James(Sales_Executive).png)
 
-### _Sprint 1 :-_
+_Sprint 1 :-_ <br>
 [Persona 1- Maria](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Personas/Maria.pdf)
 <br/>
 [Persona 2-Michael](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Personas/Michael.pdf)
@@ -154,7 +152,7 @@ Sprint Burndown Charts and Completed Tasks:-
 [Persona 3- Sarah](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Personas/Sarah.pdf)
 
 
-### _Sprint 2 :-_
+ _Sprint 2 :-_ <br>
 [Persona 1- Maria](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Personas/Maria.pdf)
 <br/>
 [Persona 2-Michael](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Personas/Michael.pdf)
