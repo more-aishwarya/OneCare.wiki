@@ -69,7 +69,8 @@ The project will be executed in multiple sprints, with each sprint focusing on s
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original-wordmark.svg" title="Github" alt="Github" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original-wordmark.svg" title="vscode" alt="vscode" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" title="vscode" alt="vscode" width="120" height="120"/>&nbsp;
-
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg"  title="vscode" alt="vscode" width="120" height="120"/>&nbsp; 
+          
             
           
 For icons please refer - https://devicon.dev
