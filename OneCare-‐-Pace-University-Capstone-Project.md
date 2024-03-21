@@ -99,8 +99,8 @@ For icons please refer - https://devicon.dev
 
 ### _Sprint 2 :-_
 1. [Watch Deliverable Sprint 2 Presentation Video](https://youtu.be/9cJP6lDa7PQ)
-<br />1a. [View Deliverable Sprint 2 Presentation Slides as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/OneCareSprint1.pdf)
-<br />1b. [Download Deliverable Sprint 2 Presentation Slides as PowerPoint](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/OneCareSprint1.pptx)
+<br />1a. [View Deliverable Sprint 2 Presentation Slides as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/OneCare.pdf)
+<br />1b. [Download Deliverable Sprint 2 Presentation Slides as PowerPoint](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/OneCare.pptx)
 
 Sprint Burndown Charts and Completed Tasks:-
 [Deliverable Sprint 2  Completed Tasks](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Sprint1_DeliverableCompleted.png)
