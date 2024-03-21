@@ -113,7 +113,7 @@ Sprint Burndown Charts and Completed Tasks:-
 
 ## Additional Project Artifacts
 ### Technical Paper
-[Technical Paper as PDF](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/Team%20Working%20Agreement.pdf) | 
+[Technical Paper as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/OneCareTechnicalPaperDraftdocx.pdf) | 
 [Download Technical Paper as Word Document](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/OneCareTechnicalPaperDraftdocx.docx)
 
 
