@@ -99,7 +99,7 @@ For icons please refer - https://devicon.dev
 
 
 ### _Sprint 2 :-_
-1. [Watch Deliverable Sprint 2 Presentation Video](https://youtu.be/9cJP6lDa7PQ)
+1. [Watch Deliverable Sprint 2 Presentation Video](https://www.youtube.com/watch?v=mQma6T4bf4I)
 <br />1a. [View Deliverable Sprint 2 Presentation Slides as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/OneCare.pdf)
 <br />1b. [Download Deliverable Sprint 2 Presentation Slides as PowerPoint](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/OneCare.pptx)
 
