@@ -103,7 +103,7 @@ For icons please refer - https://devicon.dev
 <br />1b. [Download Deliverable Sprint 2 Presentation Slides as PowerPoint](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/OneCare.pptx)
 
 Sprint Burndown Charts and Completed Tasks:-
-[Deliverable Sprint 2  Completed Tasks](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Sprint1_DeliverableCompleted.png)
+[Deliverable Sprint 2  Completed Tasks](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/Sprint2_DeliverableCompleted.png)
 
 
 
