@@ -107,6 +107,13 @@ Sprint Burndown Charts and Completed Tasks:-
 [Deliverable Sprint 2  Completed Tasks](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/Sprint2_DeliverableCompleted.png)
 
 
+### _Sprint 3 :-_
+1. [Watch Deliverable Sprint 3 Presentation Video](https://www.youtube.com/watch?v=mQma6T4bf4I)
+<br />1a. [View Deliverable Sprint 3 Presentation Slides as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/OneCare.pdf)
+<br />1b. [Download Deliverable Sprint 3 Presentation Slides as PowerPoint](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/OneCare.pptx)
+
+Sprint Burndown Charts and Completed Tasks:-
+[Deliverable Sprint 3  Completed Tasks](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%203/Sprint3_DeliverableCompleted.png)
 
 
 ***
@@ -123,19 +130,24 @@ Sprint Burndown Charts and Completed Tasks:-
 
 ### Figma Design
  _Sprint 1_ :- [Figma design](https://www.figma.com/file/PztAFgLOWfy34bfe6XDJLf/OneCare-FIgma?type=design&node-id=0%3A1&mode=design&t=b2Sqk6VnvQxhH2PW-1)<br>
- _Sprint 2_ :- [Figma design](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/figma_sprint2.pdf)
+ _Sprint 2_ :- [Figma design](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/figma_sprint2.pdf)<br>
+ _Sprint 3_ :- [Figma design](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/figma_sprint2.pdf)
 
 ### Acceptance Criteria 
 _Sprint 1_
 [View Acceptance Criteria  as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Acceptance%20criteria.pdf) | [Download Acceptance Criteria  as Excel Workbook](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Acceptance_crieria.xlsx)<br>
  _Sprint 2_
-[View Acceptance Criteria  as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/Acceptance%20criteria.pdf) | [Download Acceptance Criteria  as Excel Workbook](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/AcceptanceCriteria.xlsx)
+[View Acceptance Criteria  as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/Acceptance%20criteria.pdf) | [Download Acceptance Criteria  as Excel Workbook](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/AcceptanceCriteria.xlsx)<br>
+_Sprint 3_
+[View Acceptance Criteria  as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%203/AcceptanceCriteria.pdf) | [Download Acceptance Criteria  as Excel Workbook](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%203/AcceptanceCriteria.xlsx)
 
 ### Application Test Cases
 _Sprint 1_
 [View Test Cases as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Test%20Cases.pdf) | [Download Test Cases as Excel Workbook](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%201/Test%20Cases%20.xlsx)<br>
  _Sprint 2_
-[View Test Cases as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/Testcases.pdf) | [Download Test Cases as Excel Workbook](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/Testcases.xlsx)
+[View Test Cases as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/Testcases.pdf) | [Download Test Cases as Excel Workbook](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/Testcases.xlsx)<br>
+_Sprint 3_
+[View Test Cases as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%203/TestCases.pdf) | [Download Test Cases as Excel Workbook](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%203/TestCases.xlsx)
 
 ### Product Personas
  _Sprint 0 :-_<br>
@@ -159,3 +171,10 @@ _Sprint 1 :-_ <br>
 [Persona 2-Michael](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/Personas/Parthna%20De.pdf)
 <br/>
 [Persona 3- Sarah](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/Personas/Sarah.pdf)
+
+ _Sprint 3 :-_<br>
+[Persona 1- Aisha](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/ProductPersonas/Aisha(Software_Developer).png)
+<br/>
+[Persona 2-Sarah](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/ProductPersonas/Sarah%20(Senior%20Citizen).png)
+<br/>
+[Persona 3- James](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/ProductPersonas/James(Sales_Executive).png)
