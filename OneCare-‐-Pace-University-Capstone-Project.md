@@ -120,8 +120,8 @@ Sprint Burndown Charts and Completed Tasks:-
 
 ## Additional Project Artifacts
 ### Technical Paper
-[Technical Paper as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/OneCareTechnicalPaperDraftdocx.pdf) | 
-[Download Technical Paper as Word Document](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/OneCareTechnicalPaperDraftdocx.docx)
+[Technical Paper as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%203/OneCareTechnicalPaperdocx.pdf) | 
+[Download Technical Paper as Word Document](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%203/OneCareTechnicalPaperdocx.docx)
 
 
 ### Team Working Agreement
@@ -173,8 +173,8 @@ _Sprint 1 :-_ <br>
 [Persona 3- Sarah](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/Personas/Sarah.pdf)
 
  _Sprint 3 :-_<br>
-[Persona 1- Aisha](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/ProductPersonas/Aisha(Software_Developer).png)
+[Persona 1- Alex](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%203/Personas/ALexChen.png)
 <br/>
-[Persona 2-Sarah](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/ProductPersonas/Sarah%20(Senior%20Citizen).png)
+[Persona 2-Sarah](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%203/Personas/Sarah.png)
 <br/>
-[Persona 3- James](https://github.com/more-aishwarya/OneCare/blob/main/ProjectDocuments/ProductPersonas/James(Sales_Executive).png)
+[Persona 3- Rachel](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%203/Personas/Rachel.png)
