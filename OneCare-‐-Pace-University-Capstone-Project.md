@@ -109,8 +109,8 @@ Sprint Burndown Charts and Completed Tasks:-
 
 ### _Sprint 3 :-_
 1. [Watch Deliverable Sprint 3 Presentation Video](https://www.youtube.com/watch?v=mQma6T4bf4I)
-<br />1a. [View Deliverable Sprint 3 Presentation Slides as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/OneCare.pdf)
-<br />1b. [Download Deliverable Sprint 3 Presentation Slides as PowerPoint](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/OneCare.pptx)
+<br />1a. [View Deliverable Sprint 3 Presentation Slides as PDF](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%203/OneCare.pdf)
+<br />1b. [Download Deliverable Sprint 3 Presentation Slides as PowerPoint](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%203/OneCare.pptx)
 
 Sprint Burndown Charts and Completed Tasks:-
 [Deliverable Sprint 3  Completed Tasks](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%203/Sprint3_DeliverableCompleted.png)
@@ -131,7 +131,7 @@ Sprint Burndown Charts and Completed Tasks:-
 ### Figma Design
  _Sprint 1_ :- [Figma design](https://www.figma.com/file/PztAFgLOWfy34bfe6XDJLf/OneCare-FIgma?type=design&node-id=0%3A1&mode=design&t=b2Sqk6VnvQxhH2PW-1)<br>
  _Sprint 2_ :- [Figma design](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/figma_sprint2.pdf)<br>
- _Sprint 3_ :- [Figma design](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%202/figma_sprint2.pdf)
+ _Sprint 3_ :- [Figma design](https://github.com/more-aishwarya/OneCare/blob/main/Sprint%203/Figma%20Final.pdf)
 
 ### Acceptance Criteria 
 _Sprint 1_
